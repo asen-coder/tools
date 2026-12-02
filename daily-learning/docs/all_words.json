@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "words": [
     {
       "id": "ai_001",
@@ -10701,8 +10701,8 @@
       "definition": "差不多",
       "example": "He runs almost.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10713,8 +10713,8 @@
       "definition": "完成",
       "example": "Do it already.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10725,8 +10725,8 @@
       "definition": "尚未",
       "example": "Do it yet.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10737,8 +10737,8 @@
       "definition": "持续",
       "example": "He runs still.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10749,8 +10749,8 @@
       "definition": "肯定",
       "example": "He runs also.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10761,8 +10761,8 @@
       "definition": "否定",
       "example": "He runs either.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10773,8 +10773,8 @@
       "definition": "频率高",
       "example": "She speaks always.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10785,8 +10785,8 @@
       "definition": "频率中",
       "example": "He runs usually.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10797,8 +10797,8 @@
       "definition": "频率较高",
       "example": "He runs often.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -10809,8 +10809,8 @@
       "definition": "偶尔",
       "example": "Do it sometimes.",
       "difficulty": 5,
-      "next_review": "2026-12-02",
-      "review_count": 5,
+      "next_review": "2027-03-02",
+      "review_count": 6,
       "status": "learning"
     },
     {
@@ -13569,8 +13569,8 @@
       "definition": "投递",
       "example": "This is post.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13581,8 +13581,8 @@
       "definition": "信件",
       "example": "I have a mail.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13593,8 +13593,8 @@
       "definition": "位置",
       "example": "This is a address.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13605,8 +13605,8 @@
       "definition": "数字",
       "example": "The number is important.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13617,8 +13617,8 @@
       "definition": "编码",
       "example": "The code is important.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13629,8 +13629,8 @@
       "definition": "讯号",
       "example": "This is a signal.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13641,8 +13641,8 @@
       "definition": "声响",
       "example": "I have a sound.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13653,8 +13653,8 @@
       "definition": "杂音",
       "example": "This is a noise.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13665,8 +13665,8 @@
       "definition": "嗓音",
       "example": "I have a voice.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -13677,8 +13677,8 @@
       "definition": "讲话",
       "example": "I have a speech.",
       "difficulty": 2,
-      "next_review": "2026-12-02",
-      "review_count": 6,
+      "next_review": "2027-03-02",
+      "review_count": 7,
       "status": "learning"
     },
     {
