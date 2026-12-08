@@ -1903,8 +1903,8 @@
     "definition": "基于 HTTP 方法（GET/POST/PUT/DELETE）设计 API 的架构风格，无状态、资源导向",
     "example": "GET /users/123  →  { id: 123, name: 'Alice' }",
     "difficulty": 5,
-    "next_review": "2026-12-08",
-    "review_count": 5,
+    "next_review": "2027-03-08",
+    "review_count": 6,
     "status": "learning"
   },
   {
@@ -14287,8 +14287,8 @@
     "definition": "账号",
     "example": "I have a username.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14299,8 +14299,8 @@
     "definition": "账号",
     "example": "This is a account.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14311,8 +14311,8 @@
     "definition": "登入",
     "example": "This is login.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14323,8 +14323,8 @@
     "definition": "登出",
     "example": "This is logout.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14335,8 +14335,8 @@
     "definition": "登记",
     "example": "Let's register together.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14347,8 +14347,8 @@
     "definition": "签署",
     "example": "This is sign.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14359,8 +14359,8 @@
     "definition": "娱乐",
     "example": "The game is important.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14371,8 +14371,8 @@
     "definition": "体育",
     "example": "The sport is important.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14383,8 +14383,8 @@
     "definition": "竞赛",
     "example": "A match can help you.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14395,8 +14395,8 @@
     "definition": "比赛",
     "example": "This is a competition.",
     "difficulty": 2,
-    "next_review": "2026-12-08",
-    "review_count": 6,
+    "next_review": "2027-03-08",
+    "review_count": 7,
     "status": "learning"
   },
   {
