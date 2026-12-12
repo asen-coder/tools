@@ -775,8 +775,8 @@
     "definition": "声音频率高低的感知属性，频率越高音越高",
     "example": "A4 (concert A) has a pitch of 440 Hz",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -787,8 +787,8 @@
     "definition": "按固定音程关系依序排列的一组音符，是旋律和和声的基础",
     "example": "C major scale: C D E F G A B C (no sharps or flats)",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -799,8 +799,8 @@
     "definition": "多个音符同时发声产生的音程关系，为旋律增添色彩和情感",
     "example": "Singing in harmony means two voices at different pitches at once",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -811,8 +811,8 @@
     "definition": "用竖线分隔的固定拍数音乐单元，就像文字中的句子",
     "example": "In 4/4 time, each measure contains exactly 4 quarter-note beats",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -823,8 +823,8 @@
     "definition": "频率比为 2:1 的两个音之间的音程，听起来'相同但高低不同'",
     "example": "A4 (440Hz) and A5 (880Hz) are one octave apart",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -835,8 +835,8 @@
     "definition": "音乐演奏的响度变化，从弱到强用 pp/p/mp/mf/f/ff 标记",
     "example": "pp (pianissimo) = very soft; ff (fortissimo) = very loud",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2203,8 +2203,8 @@
     "definition": "由全-全-半-全-全-全-半音程排列的七声音阶，听起来明亮、欢快",
     "example": "C major: C D E F G A B C  (W W H W W W H)",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14767,8 +14767,8 @@
     "definition": "活动",
     "example": "I have a event.",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14779,8 +14779,8 @@
     "definition": "行动",
     "example": "A activity can help you.",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -14791,8 +14791,8 @@
     "definition": "嗜好",
     "example": "A hobby can help you.",
     "difficulty": 2,
-    "next_review": "2026-12-12",
-    "review_count": 6,
+    "next_review": "2027-03-12",
+    "review_count": 7,
     "status": "learning"
   },
   {
