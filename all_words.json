@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "words": [
     {
       "id": "ai_001",
@@ -465,8 +465,8 @@
       "definition": "将子元素的事件监听绑定到父元素，利用事件冒泡减少监听器数量",
       "example": "list.addEventListener('click', e => { if (e.target.matches('li')) handle(e) })",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -477,8 +477,8 @@
       "definition": "内层函数能访问并记住外层函数作用域变量的特性，即使外层已执行完毕",
       "example": "function counter() { let n=0; return () => ++n }  // returned fn is a closure",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -489,8 +489,8 @@
       "definition": "代表未来某个异步操作结果的对象，状态只能从 pending 变为 fulfilled 或 rejected",
       "example": "fetch('/api').then(r => r.json()).catch(err => console.error(err))",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -501,8 +501,8 @@
       "definition": "限制函数在连续触发时只在最后一次停止后才执行，常用于搜索输入",
       "example": "const search = debounce(query => api.search(query), 300)",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2217,8 +2217,8 @@
       "definition": "由全-半-全-全-半-全-全音程排列的七声音阶，听起来忧郁、深沉",
       "example": "A minor: A B C D E F G A  (natural minor, relative to C major)",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2241,8 +2241,8 @@
       "definition": "由五个音符构成的音阶，在流行、蓝调、中国传统音乐中广泛使用",
       "example": "C major pentatonic: C D E G A  (remove 4th and 7th from major scale)",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2253,8 +2253,8 @@
       "definition": "演奏或演唱时音高快速微小的周期性波动，增加音符的表现力和温暖感",
       "example": "Classical violinists use wide vibrato; jazz guitarists prefer narrow, fast vibrato",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2265,8 +2265,8 @@
       "definition": "音乐中音量强弱的变化，从最弱（ppp）到最强（fff），是表达情感的重要手段",
       "example": "mp (mezzo-piano) → mf (mezzo-forte) → f (forte) → ff (fortissimo)",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2373,8 +2373,8 @@
       "definition": "使不同乐器或声音听起来不同的音质特征，即使音高相同也各有其独特的声音质地",
       "example": "A violin and flute playing the same A4 note sound different due to their timbre",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2421,8 +2421,8 @@
       "definition": "和弦音符不同时发音、而是按顺序一个个弹奏，像竖琴拨弦的效果",
       "example": "Roll the chord from bottom to top—play it as an arpeggio, not a block chord",
       "difficulty": 2,
-      "next_review": "2026-12-13",
-      "review_count": 6,
+      "next_review": "2027-03-13",
+      "review_count": 7,
       "status": "learning"
     },
     {
