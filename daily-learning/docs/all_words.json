@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "words": [
     {
       "id": "ai_001",
@@ -513,8 +513,8 @@
       "definition": "限制函数在固定时间间隔内最多执行一次，常用于滚动/窗口 resize",
       "example": "window.addEventListener('scroll', throttle(handleScroll, 100))",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -525,8 +525,8 @@
       "definition": "按需加载资源（图片、组件、路由等），而非页面初始化时全部加载",
       "example": "const UserProfile = defineAsyncComponent(() => import('./UserProfile.vue'))",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -537,8 +537,8 @@
       "definition": "用户在屏幕上实际可见的网页区域，响应式设计的基准参照",
       "example": "<meta name='viewport' content='width=device-width, initial-scale=1'>",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -549,8 +549,8 @@
       "definition": "用有意义的标签（article/section/header）描述内容结构，而非全用 div",
       "example": "<article><h2>Title</h2><p>Content</p></article>  // vs <div><div>...",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -561,8 +561,8 @@
       "definition": "确保网页对所有用户（包括残障人士）可用的设计实践，简称 a11y",
       "example": "<button aria-label='Close dialog'>×</button>  // screen reader can read it",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1653,8 +1653,8 @@
       "definition": "Vue 3 中将对象/数组转为深层响应式的函数，无需 .value 访问",
       "example": "const state = reactive({ count: 0, user: { name: 'Alice' } })\nstate.count++",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1665,8 +1665,8 @@
       "definition": "Vue 3 中基于其他响应式数据派生的只读属性，自动追踪依赖并缓存结果",
       "example": "const doubled = computed(() => count.value * 2)",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1677,8 +1677,8 @@
       "definition": "Vue 3 中监听特定响应式数据变化并执行副作用的 API",
       "example": "watch(count, (newVal, oldVal) => { console.log(`${oldVal} → ${newVal}`) })",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1701,8 +1701,8 @@
       "definition": "Vue 组件中供父组件注入内容的占位符，实现组件内容的灵活定制",
       "example": "<MyCard><template #title>Hello</template></MyCard>",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1725,8 +1725,8 @@
       "definition": "Vue 3 setup script 中声明组件接收的 props 及其类型约束的编译器宏",
       "example": "const props = defineProps<{ title: string; count?: number }>()",
       "difficulty": 2,
-      "next_review": "2026-12-14",
-      "review_count": 6,
+      "next_review": "2027-03-14",
+      "review_count": 7,
       "status": "learning"
     },
     {
