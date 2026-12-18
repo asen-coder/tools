@@ -1339,8 +1339,8 @@
     "definition": "LangGraph 的核心数据结构，定义节点（操作）和边（流转路径）构成的有向图",
     "example": "graph = StateGraph(State)\ngraph.add_node('research', research_node)\ngraph.add_edge('research', 'write')",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1351,8 +1351,8 @@
     "definition": "LangGraph 在每个节点执行后保存的完整状态快照，用于断点续跑和人工干预",
     "example": "memory = MemorySaver()\ngraph = builder.compile(checkpointer=memory)",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1363,8 +1363,8 @@
     "definition": "在 AI 工作流中设置人工审核节点，让人类在关键决策点审批或修正",
     "example": "graph.compile(interrupt_before=['sensitive_action'])",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1375,8 +1375,8 @@
     "definition": "多个专职 AI 智能体协同工作，分别负责不同子任务（如研究员 + 写手 + 审稿人）",
     "example": "supervisor → researcher → writer → reviewer",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1459,8 +1459,8 @@
     "definition": "衡量两个向量方向接近程度的指标（-1 到 1），向量数据库检索的核心算法",
     "example": "similarity = dot(a, b) / (norm(a) * norm(b))",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1495,8 +1495,8 @@
     "definition": "将模型权重从高精度浮点数压缩为低精度整数，减少内存占用和推理延迟",
     "example": "llama.cpp runs LLaMA-3 with 4-bit quantization on consumer hardware",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1519,8 +1519,8 @@
     "definition": "无需针对性训练示例，直接让模型执行从未见过的任务的能力",
     "example": "GPT-4 can classify sentiment zero-shot by just describing the task in the prompt",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1543,8 +1543,8 @@
     "definition": "让模型在给出最终答案前显式写出中间推理步骤，显著提升复杂问题的准确率",
     "example": "Let's think step by step: first calculate X, then Y, therefore Z.",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1579,8 +1579,8 @@
     "definition": "防止 AI 输出有害内容或越界行为的安全机制，包括输入过滤和输出校验",
     "example": "Input guardrail blocks prompt injection; output guardrail checks for PII",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1615,8 +1615,8 @@
     "definition": "LLM 服务每秒能处理的 token 数量，衡量模型在高并发场景下的性能",
     "example": "This deployment achieves 200 tokens/sec throughput on A100 GPU",
     "difficulty": 3,
-    "next_review": "2026-12-18",
-    "review_count": 6,
+    "next_review": "2027-03-18",
+    "review_count": 7,
     "status": "learning"
   },
   {
