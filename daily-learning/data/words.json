@@ -847,8 +847,8 @@
     "definition": "将和弦各音依次单独弹奏而非同时发声，常用于钢琴和吉他",
     "example": "Playing C-E-G one by one upward is a C major arpeggio",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -859,8 +859,8 @@
     "definition": "短促分离地弹奏每个音符，在音符上方或下方标记小圆点",
     "example": "Staccato notes sound like light, bouncy raindrops",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -871,8 +871,8 @@
     "definition": "音符之间流畅连贯地演奏，没有间断，用弧线（连线）标记",
     "example": "Legato playing sounds smooth like flowing water",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -883,8 +883,8 @@
     "definition": "将重音放在通常较弱的拍点上，造成节奏错位感，爵士乐大量使用",
     "example": "Most pop and jazz music uses syncopation for a groove feel",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -895,8 +895,8 @@
     "definition": "音量逐渐增大的演奏方式，用 < 符号或 cresc. 标记",
     "example": "The orchestra played a crescendo leading to the climax",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -907,8 +907,8 @@
     "definition": "演奏时实时创作而非演奏预先写好的乐谱，爵士乐的灵魂",
     "example": "Jazz musicians improvise solos over chord progressions",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1627,8 +1627,8 @@
     "definition": "确保 AI 输出基于真实可验证的信息，而非凭空生成，通常通过 RAG 或工具调用实现",
     "example": "Grounding the chatbot with a product database ensures it only mentions real products",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2167,8 +2167,8 @@
     "definition": "多个和弦按特定顺序排列形成的音乐骨架，决定歌曲的情感走向",
     "example": "I-V-vi-IV (C-G-Am-F) is the most commonly used pop chord progression",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2179,8 +2179,8 @@
     "definition": "乐谱开头标明每小节拍数和基准音符时值的记号，如 4/4 表示每小节四个四分音符",
     "example": "4/4 is common in pop; 3/4 is waltz; 6/8 gives a compound duple feel",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2191,8 +2191,8 @@
     "definition": "五线谱开头标明升降号的记号，决定乐曲所在的调式（大调或小调）",
     "example": "Two sharps (F# and C#) indicates D major or B minor key",
     "difficulty": 3,
-    "next_review": "2026-12-19",
-    "review_count": 6,
+    "next_review": "2027-03-19",
+    "review_count": 7,
     "status": "learning"
   },
   {
