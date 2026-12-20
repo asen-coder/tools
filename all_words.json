@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "words": [
     {
       "id": "ai_001",
@@ -573,8 +573,8 @@
       "definition": "在客户端激活服务端渲染的静态 HTML，绑定事件使其具有交互能力",
       "example": "SSR renders HTML on server; hydration makes it interactive in browser",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -585,8 +585,8 @@
       "definition": "在服务器上生成完整 HTML 再发送给浏览器，首屏快、SEO 好",
       "example": "Nuxt.js/Next.js use SSR; initial page is rendered on the server",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -597,8 +597,8 @@
       "definition": "打包时自动移除未被引用的代码，减小最终 bundle 体积",
       "example": "import { ref } from 'vue'  // only 'ref' is bundled, not entire Vue",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2229,8 +2229,8 @@
       "definition": "两个音符之间的音高距离，以度数（unison/third/fifth/octave）表示",
       "example": "C to G is a perfect fifth (7 semitones); C to E is a major third (4 semitones)",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2301,8 +2301,8 @@
       "definition": "指示演奏逐渐加快速度的术语，常缩写为 accel.",
       "example": "The piece builds tension with an accelerando before the climactic final chord",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2313,8 +2313,8 @@
       "definition": "指示演奏逐渐放慢速度的术语，常缩写为 rit. 或 ritard.",
       "example": "The conductor signals a ritardando for the ending phrase",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2325,8 +2325,8 @@
       "definition": "将一段音乐整体移高或降低固定音程，改变调性但保持旋律和声的内部关系不变",
       "example": "Transpose 'Happy Birthday' from C to G so it fits your vocal range",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2361,8 +2361,8 @@
       "definition": "将重音移至通常不强的拍子（如弱拍或拍的弱部），制造推拉感，是爵士和流行音乐的特征",
       "example": "The ska rhythm accents the offbeats (2 and 4) creating a syncopated feel",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2397,8 +2397,8 @@
       "definition": "指示音符要平滑连接、无明显间隔地演奏，与断奏（staccato）相对",
       "example": "Play this melody legato—like a singer breathing between phrases, not choppy",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2409,8 +2409,8 @@
       "definition": "指示音符要短促分离地演奏，每个音符之间有明显间隔，通常以小圆点标记",
       "example": "The staccato eighth notes in the opening give a playful, bouncy character",
       "difficulty": 3,
-      "next_review": "2026-12-20",
-      "review_count": 6,
+      "next_review": "2027-03-20",
+      "review_count": 7,
       "status": "learning"
     },
     {
