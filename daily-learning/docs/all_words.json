@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "words": [
     {
       "id": "ai_001",
@@ -321,8 +321,8 @@
       "definition": "LangGraph 的核心类，定义以共享状态驱动的有向图工作流",
       "example": "graph = StateGraph(AgentState)\ngraph.add_node('llm', call_llm)",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -333,8 +333,8 @@
       "definition": "LangGraph 中根据当前状态动态决定流向哪个节点的路由逻辑",
       "example": "graph.add_conditional_edges('agent', should_continue, {'tools': 'tools', 'end': END})",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -345,8 +345,8 @@
       "definition": "LangGraph 中保存图执行状态的机制，支持暂停、恢复和人工审核",
       "example": "memory = MemorySaver()\ngraph = graph.compile(checkpointer=memory)",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -357,8 +357,8 @@
       "definition": "在自动化 AI 流程中插入人工审核/确认节点，防止危险操作自动执行",
       "example": "graph.add_node('human_review', interrupt_before=['execute_code'])",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -369,8 +369,8 @@
       "definition": "LangGraph 中可独立运行、也可嵌套进父图的封装图结构",
       "example": "parent.add_node('child_graph', child_graph.compile())",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -381,8 +381,8 @@
       "definition": "在预训练大模型基础上，用特定领域数据继续训练以适应专用任务",
       "example": "Fine-tune GPT-4o-mini on customer support data to improve domain accuracy",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1509,8 +1509,8 @@
       "definition": "通过人类标注者对 AI 输出打分来训练奖励模型，再用强化学习优化 AI 行为的技术",
       "example": "ChatGPT was trained using RLHF to align responses with human preferences",
       "difficulty": 4,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2085,8 +2085,8 @@
       "definition": "JavaScript 运行时处理异步回调的机制：调用栈清空后从任务队列取出待执行任务",
       "example": "setTimeout callback runs after current synchronous code finishes",
       "difficulty": 3,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2133,8 +2133,8 @@
       "definition": "为不支持某特性的旧浏览器提供该特性实现的代码片段",
       "example": "core-js polyfills Array.prototype.flatMap for IE11",
       "difficulty": 3,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2157,8 +2157,8 @@
       "definition": "将大型应用拆分为多个小型独立服务，每个服务负责单一业务能力，可独立部署和扩展",
       "example": "User service + Order service + Payment service → communicate via REST/gRPC",
       "difficulty": 3,
-      "next_review": "2026-12-23",
-      "review_count": 6,
+      "next_review": "2027-03-23",
+      "review_count": 7,
       "status": "learning"
     },
     {
