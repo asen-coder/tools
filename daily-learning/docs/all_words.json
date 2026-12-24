@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "words": [
     {
       "id": "ai_001",
@@ -921,8 +921,8 @@
       "definition": "两条或多条独立旋律线同时演奏并在和声上形成协调关系的作曲技术",
       "example": "Bach's fugues are masterpieces of contrapuntal writing",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -933,8 +933,8 @@
       "definition": "在音乐作品中从一个调性转换到另一个调性的作曲技法",
       "example": "The song modulated from C major to E major for the final chorus",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -945,8 +945,8 @@
       "definition": "同时存在两种或多种不同节奏型的音乐手法，如 3 对 2 或 4 对 3",
       "example": "West African drumming often features complex polyrhythms",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -957,8 +957,8 @@
       "definition": "听起来紧张、不稳定、'需要解决'的音程或和弦组合",
       "example": "A tritone interval sounds tense and dissonant",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1557,8 +1557,8 @@
       "definition": "让 AI 交替进行推理（Reasoning）和工具调用（Acting），用于构建复杂任务智能体",
       "example": "Thought: I need to search → Action: search('query') → Observation: result",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -1605,8 +1605,8 @@
       "definition": "Transformer 模型的核心，让模型在处理每个 token 时动态关注最相关的部分",
       "example": "Self-attention allows 'bank' to attend to 'river' or 'money' based on context",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2277,8 +2277,8 @@
       "definition": "告知演奏者延长音符或休止符时值（超过正常时值）的记号，时长由演奏者判断",
       "example": "Beethoven's 'fate motif' uses a fermata on the fourth note for dramatic effect",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2289,8 +2289,8 @@
       "definition": "乐曲结束前的收尾段落，通常从主体旋律中独立出来，以强烈的结束感收束",
       "example": "The coda begins at measure 120 after the D.S. al Coda marking",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2337,8 +2337,8 @@
       "definition": "乐曲从一个调性过渡到另一个调性的技术，为音乐增加色彩变化和情绪张力",
       "example": "The chorus modulates from C major to E major for an uplifting effect",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
@@ -2349,8 +2349,8 @@
       "definition": "弦乐器演奏技术：用手指拨弦而非用琴弓拉奏，音色短促、颗粒感强",
       "example": "Stravinsky's 'Firebird' features pizzicato strings creating a mysterious texture",
       "difficulty": 4,
-      "next_review": "2026-12-24",
-      "review_count": 6,
+      "next_review": "2027-03-24",
+      "review_count": 7,
       "status": "learning"
     },
     {
