@@ -7,8 +7,8 @@
     "definition": "基于海量文本训练、能理解和生成自然语言的大型神经网络模型",
     "example": "from langchain_openai import ChatOpenAI\nllm = ChatOpenAI(model='gpt-4o')",
     "difficulty": 5,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -19,8 +19,8 @@
     "definition": "发送给语言模型的输入文本，直接决定模型输出质量",
     "example": "prompt = 'Summarize the following text in one sentence: {text}'",
     "difficulty": 5,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -31,8 +31,8 @@
     "definition": "LLM 处理文本的基本单位，约等于 0.75 个英文单词或 1-2 个汉字",
     "example": "'Hello world' is typically 2 tokens; pricing is per token",
     "difficulty": 5,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -43,8 +43,8 @@
     "definition": "LangChain 的核心概念，将多个组件（LLM、提示、解析器等）按顺序串联",
     "example": "chain = prompt | llm | output_parser",
     "difficulty": 5,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -655,8 +655,8 @@
     "definition": "在浏览器后台运行的脚本，可拦截网络请求实现离线缓存和推送通知",
     "example": "self.addEventListener('fetch', e => e.respondWith(caches.match(e.request)))",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -667,8 +667,8 @@
     "definition": "将组件内部 DOM 封装成独立作用域，外部 CSS 无法穿透影响内部样式",
     "example": "Web Components use shadow DOM for style encapsulation",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -679,8 +679,8 @@
     "definition": "将大型前端应用拆分成多个可独立开发、部署的小应用的架构模式",
     "example": "qiankun / Module Federation enable micro-frontend architectures",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -691,8 +691,8 @@
     "definition": "渲染引擎能中断低优先级渲染去处理高优先级更新，保持 UI 响应",
     "example": "React 18's concurrent mode can pause rendering to handle user input first",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2383,8 +2383,8 @@
     "definition": "在乐曲中反复出现的固定节奏或旋律模式，是流行歌曲和古典作品的常见结构基础",
     "example": "Pachelbel's Canon is built on a repeating bass ostinato of 8 notes",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2431,8 +2431,8 @@
     "definition": "演奏时灵活调整节奏速度，不受节拍器约束，根据音乐表达需要自由加快或放慢",
     "example": "Chopin's nocturnes are meant to be played with rubato—feel the music, not the beat",
     "difficulty": 4,
-    "next_review": "2026-12-25",
-    "review_count": 6,
+    "next_review": "2027-03-25",
+    "review_count": 7,
     "status": "learning"
   },
   {
