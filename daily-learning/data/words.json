@@ -55,8 +55,8 @@
     "definition": "使用已训练好的模型对新输入进行预测或生成的过程",
     "example": "response = llm.invoke('What is RAG?')  # inference call",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -67,8 +67,8 @@
     "definition": "从数据中学习规律并做出预测或生成的数学系统",
     "example": "llm = ChatOpenAI(model='gpt-4o-mini')  # select a model",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -1423,8 +1423,8 @@
     "definition": "对话开始前设置 AI 角色、规则和约束的特殊指令",
     "example": "You are a helpful assistant. Always respond in Chinese.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2815,8 +2815,8 @@
     "definition": "常见水果",
     "example": "A apple can help you.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2827,8 +2827,8 @@
     "definition": "黄色长形水果",
     "example": "The banana is important.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2839,8 +2839,8 @@
     "definition": "橙色水果",
     "example": "I have a orange.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2851,8 +2851,8 @@
     "definition": "水果",
     "example": "The pear is important.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2863,8 +2863,8 @@
     "definition": "小颗粒水果",
     "example": "The grape is important.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2875,8 +2875,8 @@
     "definition": "大型夏季水果",
     "example": "This is a watermelon.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
@@ -2887,8 +2887,8 @@
     "definition": "红色小水果",
     "example": "The strawberry is important.",
     "difficulty": 5,
-    "next_review": "2026-12-26",
-    "review_count": 6,
+    "next_review": "2027-03-26",
+    "review_count": 7,
     "status": "learning"
   },
   {
